@@ -3,6 +3,11 @@
 # so React Router can handle the URLs correctly
 
 [[redirects]]
+  from = "/movingsale"
+  to = "/movingsale/index.html"
+  status = 200
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
